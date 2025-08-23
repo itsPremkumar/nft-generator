@@ -1,4 +1,4 @@
-# NFT Generator  ❤️ ❤️
+# NFT Generator  
 
 This project contains a Python script that uses a pre-trained Stable Diffusion model to generate a collection of unique images that can be used as NFTs.
 
