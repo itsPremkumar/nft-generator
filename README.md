@@ -15,6 +15,8 @@ The script programmatically generates 100 unique images by creating detailed tex
 
 ## Requirements
 
+
+
 - Python 3.6+
 - PyTorch
 - Diffusers
